@@ -35,7 +35,8 @@ dependencies {
         if (localPlatformPath.isPresent) {
             local(localPlatformPath)
         } else {
-            create(properties("platformType"), properties("platformVersion"))
+            // IntelliJ IDEA Community (IC) is no longer published since 2025.3; use the unified IntelliJ IDEA distribution.
+            intellijIdea(properties("platformVersion"))
         }
 
         pluginVerifier()
