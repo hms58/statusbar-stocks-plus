@@ -83,7 +83,7 @@ public class StocksWidgetFactory implements StatusBarWidgetFactory {
         private List<Object[]> lastCodeDetailList = new ArrayList<>();
 
         public StockWidget(Project project) {
-            new UiNotifyConnector(this, this);
+            UiNotifyConnector.installOn(this, this);
             // 初始化显示状态
             showingStock = AppSettingsState.getInstance().showingStock;
             this.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -126,7 +126,7 @@ public class StocksWidgetFactory implements StatusBarWidgetFactory {
                         configItem.addActionListener(ev -> {
                             ShowSettingsUtil.getInstance().showSettingsDialog(
                                     project,
-                                    "Statusbar Stocks Plus" // 这里是你的Configurable显示名或类
+                                    PluginSettingsConfigurable.class
                             );
                         });
                         menu.add(configItem);

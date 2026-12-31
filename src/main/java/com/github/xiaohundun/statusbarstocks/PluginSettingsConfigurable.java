@@ -17,7 +17,7 @@ public class PluginSettingsConfigurable implements Configurable {
 
     @Override
     public @NlsContexts.ConfigurableName String getDisplayName() {
-        return "Statusbar Stock Plus";
+        return "Statusbar Stocks Plus";
     }
 
     @Override
