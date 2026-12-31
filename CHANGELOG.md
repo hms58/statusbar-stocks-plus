@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [2.2.3] - 2026-12-31
+
+- 兼容 GoLand 2026.3.2（IDE build 263），移除构建号上限
+
 ## [2.2.2] - 2025-07-01
 
 直接右击图标，打开插件配置页，方便快速修改股票列表![](https://github.com/user-attachments/assets/5227074e-6b4d-4bc7-b0c1-3abea0b35ba1)

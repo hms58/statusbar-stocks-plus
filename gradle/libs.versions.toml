@@ -3,18 +3,16 @@
 annotations = "26.0.2"
 
 # plugins
-kotlin = "2.0.0"
-changelog = "2.2.0"
-gradleIntelliJPlugin = "1.17.4"
-qodana = "2025.1.1"
-kover = "0.7.6"
+changelog = "2.5.0"
+gradleIntelliJPlugin = "2.20.1"
+qodana = "2026.3.4"
+kover = "0.9.11"
 
 [libraries]
 annotations = { group = "org.jetbrains", name = "annotations", version.ref = "annotations" }
 
 [plugins]
 changelog = { id = "org.jetbrains.changelog", version.ref = "changelog" }
-gradleIntelliJPlugin = { id = "org.jetbrains.intellij", version.ref = "gradleIntelliJPlugin" }
-kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+gradleIntelliJPlugin = { id = "org.jetbrains.intellij.platform", version.ref = "gradleIntelliJPlugin" }
 kover = { id = "org.jetbrains.kotlinx.kover", version.ref = "kover" }
 qodana = { id = "org.jetbrains.qodana", version.ref = "qodana" }
